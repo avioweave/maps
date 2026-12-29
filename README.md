@@ -2,6 +2,8 @@
 
 # AvioWeave Maps
 
+[![AvioWeave Maps: Land cover by location. A glowing tiled map of green fields, forest, farmland and small towns along a winding blue river, one tile highlighted.](docs/social-preview-640.jpg)](docs/social-preview.jpg)
+
 A world-wide, community-built collection of **ground material cells** for browser flight and driving sims: what the
 ground is made of (grass, forest, fields, asphalt, concrete, water, gravel, ...) on a fixed Web Mercator grid,
 without any aerial photos. Part of the AvioWeave family. The first consumer is
@@ -101,7 +103,8 @@ When you use or show the cells, credit: "© OpenStreetMap contributors; USDA FSA
   "© OpenStreetMap contributors" when you use or show them. See [DATA-LICENSE.md](DATA-LICENSE.md).
 - The other inputs are public domain: USDA FSA NAIP imagery, MRLC NLCD 2021 land cover, US Census TIGER boundaries.
 - **Code** (`tools/`, `index.html`, `docs/*.html`, `docs/*.js`): MIT, see [LICENSE](LICENSE).
-- The AvioWeave name and icons (`docs/brand/`, the README icon) are © Lewis Moten and follow the
+- The AvioWeave name, icons (`docs/brand/`, the README icon) and social preview images (`docs/social-preview*.jpg`)
+  are © Lewis Moten and follow the
   [AvioWeave trademark terms](https://github.com/avioweave/brand-kit/blob/main/TRADEMARKS.md), not the MIT license.
 
 ## Hosting limits (honest numbers)
