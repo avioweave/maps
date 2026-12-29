@@ -1,0 +1,654 @@
+{
+ "map_format": "avioweave-map-package",
+ "format_version": 1,
+ "generated_by": "tools/build_index.py (do not edit by hand)",
+ "url_pattern": "cells/z{cell_z}/{x}/{y}/{layer}.pmtiles",
+ "cell_zoom": 11,
+ "overview_cell_zoom": 7,
+ "cell_zoom_ranges": {
+  "7": [
+   7,
+   10
+  ],
+  "11": [
+   11,
+   17
+  ]
+ },
+ "layers": {
+  "material": {
+   "archives": 10,
+   "bytes": 22071497,
+   "legend": [
+    {
+     "id": 0,
+     "key": "shadow",
+     "name": "shadow/unknown",
+     "palette_rgb": [
+      40,
+      40,
+      48
+     ],
+     "render_rgb": [
+      52,
+      62,
+      44
+     ],
+     "shader": {
+      "detail": "forest_floor",
+      "note": "mostly canopy gaps and tree shadow"
+     }
+    },
+    {
+     "id": 1,
+     "key": "grass",
+     "name": "grass/lawn",
+     "palette_rgb": [
+      140,
+      200,
+      80
+     ],
+     "render_rgb": [
+      104,
+      128,
+      66
+     ],
+     "shader": {
+      "detail": "grass",
+      "scale_m": 2.0,
+      "contrast": 0.18
+     }
+    },
+    {
+     "id": 2,
+     "key": "forest",
+     "name": "forest canopy",
+     "palette_rgb": [
+      20,
+      100,
+      40
+     ],
+     "render_rgb": [
+      46,
+      70,
+      38
+     ],
+     "shader": {
+      "detail": "canopy",
+      "scale_m": 7.0,
+      "contrast": 0.35
+     }
+    },
+    {
+     "id": 3,
+     "key": "crop",
+     "name": "crop/field",
+     "palette_rgb": [
+      220,
+      200,
+      90
+     ],
+     "render_rgb": [
+      124,
+      130,
+      72
+     ],
+     "shader": {
+      "detail": "rows",
+      "scale_m": 1.5,
+      "contrast": 0.15
+     }
+    },
+    {
+     "id": 4,
+     "key": "soil",
+     "name": "bare soil",
+     "palette_rgb": [
+      170,
+      120,
+      80
+     ],
+     "render_rgb": [
+      128,
+      102,
+      76
+     ],
+     "shader": {
+      "detail": "soil",
+      "scale_m": 3.0,
+      "contrast": 0.2
+     }
+    },
+    {
+     "id": 5,
+     "key": "water",
+     "name": "water",
+     "palette_rgb": [
+      40,
+      110,
+      220
+     ],
+     "render_rgb": [
+      46,
+      72,
+      84
+     ],
+     "shader": {
+      "detail": "water",
+      "scale_m": 12.0,
+      "contrast": 0.08,
+      "specular": 0.6
+     }
+    },
+    {
+     "id": 6,
+     "key": "asphalt_road",
+     "name": "asphalt road",
+     "palette_rgb": [
+      80,
+      80,
+      90
+     ],
+     "render_rgb": [
+      62,
+      62,
+      64
+     ],
+     "shader": {
+      "detail": "asphalt",
+      "scale_m": 0.6,
+      "contrast": 0.12
+     }
+    },
+    {
+     "id": 7,
+     "key": "asphalt_lot",
+     "name": "asphalt lot",
+     "palette_rgb": [
+      110,
+      110,
+      125
+     ],
+     "render_rgb": [
+      78,
+      78,
+      80
+     ],
+     "shader": {
+      "detail": "asphalt",
+      "scale_m": 0.6,
+      "contrast": 0.12
+     }
+    },
+    {
+     "id": 8,
+     "key": "concrete",
+     "name": "concrete",
+     "palette_rgb": [
+      200,
+      200,
+      200
+     ],
+     "render_rgb": [
+      150,
+      148,
+      140
+     ],
+     "shader": {
+      "detail": "concrete",
+      "scale_m": 1.0,
+      "contrast": 0.08
+     }
+    },
+    {
+     "id": 9,
+     "key": "roof_dark",
+     "name": "dark roof",
+     "palette_rgb": [
+      130,
+      50,
+      50
+     ],
+     "render_rgb": [
+      90,
+      84,
+      80
+     ],
+     "shader": {
+      "detail": "concrete",
+      "note": "under buildings; drawn as pavement"
+     }
+    },
+    {
+     "id": 10,
+     "key": "roof_light",
+     "name": "light roof",
+     "palette_rgb": [
+      240,
+      160,
+      160
+     ],
+     "render_rgb": [
+      140,
+      138,
+      132
+     ],
+     "shader": {
+      "detail": "concrete",
+      "note": "under buildings; drawn as pavement"
+     }
+    },
+    {
+     "id": 11,
+     "key": "gravel",
+     "name": "gravel",
+     "palette_rgb": [
+      190,
+      170,
+      140
+     ],
+     "render_rgb": [
+      132,
+      122,
+      104
+     ],
+     "shader": {
+      "detail": "gravel",
+      "scale_m": 0.8,
+      "contrast": 0.2
+     }
+    },
+    {
+     "id": 255,
+     "key": "nodata",
+     "name": "no data",
+     "palette_rgb": [
+      0,
+      0,
+      0
+     ],
+     "transparent": true,
+     "shader": {
+      "detail": "fallback",
+      "note": "draw the sim's own ground shading"
+     }
+    }
+   ]
+  }
+ },
+ "regions": {
+  "us-va-warren-county": {
+   "archives": 10,
+   "bytes": 22071497,
+   "cells": 8,
+   "layers": [
+    "material"
+   ],
+   "built_utc": "2026-12-29T20:52:17Z",
+   "generators": [
+    "avioweave-terrain 0.5.0 (2a71f97)"
+   ]
+  }
+ },
+ "totals": {
+  "archives": 10,
+  "bytes": 22071497,
+  "cell_archive_bytes": {
+   "min": 81301,
+   "median": 2500342,
+   "max": 7054455
+  }
+ },
+ "archives": [
+  {
+   "path": "cells/z7/36/48/material.pmtiles",
+   "layer": "material",
+   "kind": "overview",
+   "cell": {
+    "z": 7,
+    "x": 36,
+    "y": 48
+   },
+   "name": "n38.823_w078.750__z7_36_48",
+   "bounds_wgs84": [
+    -78.75,
+    38.822591,
+    -75.9375,
+    40.9798981
+   ],
+   "sw_corner": [
+    38.822591,
+    -78.75
+   ],
+   "zoom_range": [
+    7,
+    10
+   ],
+   "tiles": 6,
+   "bytes": 19378,
+   "sha256": "c35e1fc254ca1bed90b16aa3eff97f2a0365db3eb05e6cf3f5e1260de6ad71cc",
+   "format_version": 1,
+   "layer_version": 1,
+   "generator": "avioweave-terrain 0.5.0 (2a71f97)",
+   "built_utc": "2026-12-29T20:52:17Z",
+   "region": "us-va-warren-county",
+   "license": "ODbL-1.0",
+   "attribution": "\u00a9 OpenStreetMap contributors; USDA FSA NAIP; MRLC NLCD 2021"
+  },
+  {
+   "path": "cells/z7/36/49/material.pmtiles",
+   "layer": "material",
+   "kind": "overview",
+   "cell": {
+    "z": 7,
+    "x": 36,
+    "y": 49
+   },
+   "name": "n36.598_w078.750__z7_36_49",
+   "bounds_wgs84": [
+    -78.75,
+    36.5978891,
+    -75.9375,
+    38.822591
+   ],
+   "sw_corner": [
+    36.597889,
+    -78.75
+   ],
+   "zoom_range": [
+    7,
+    10
+   ],
+   "tiles": 4,
+   "bytes": 8810,
+   "sha256": "d05ba9c29ffcadf0e0fc247e2c8289645de523ab20988d2f3e24233a577ca859",
+   "format_version": 1,
+   "layer_version": 1,
+   "generator": "avioweave-terrain 0.5.0 (2a71f97)",
+   "built_utc": "2026-12-29T20:52:17Z",
+   "region": "us-va-warren-county",
+   "license": "ODbL-1.0",
+   "attribution": "\u00a9 OpenStreetMap contributors; USDA FSA NAIP; MRLC NLCD 2021"
+  },
+  {
+   "path": "cells/z11/578/782/material.pmtiles",
+   "layer": "material",
+   "kind": "cell",
+   "cell": {
+    "z": 11,
+    "x": 578,
+    "y": 782
+   },
+   "name": "n38.959_w078.398__z11_578_782",
+   "bounds_wgs84": [
+    -78.3984375,
+    38.9594088,
+    -78.2226562,
+    39.0959629
+   ],
+   "sw_corner": [
+    38.959409,
+    -78.398438
+   ],
+   "zoom_range": [
+    11,
+    16
+   ],
+   "tiles": 407,
+   "bytes": 2500342,
+   "sha256": "6a8ba1c1d4660c2691f74bd34e2d7d15c69b858704c1c00395c762bb280e2c51",
+   "format_version": 1,
+   "layer_version": 1,
+   "generator": "avioweave-terrain 0.5.0 (2a71f97)",
+   "built_utc": "2026-12-29T20:52:17Z",
+   "region": "us-va-warren-county",
+   "license": "ODbL-1.0",
+   "attribution": "\u00a9 OpenStreetMap contributors; USDA FSA NAIP; MRLC NLCD 2021"
+  },
+  {
+   "path": "cells/z11/578/783/material.pmtiles",
+   "layer": "material",
+   "kind": "cell",
+   "cell": {
+    "z": 11,
+    "x": 578,
+    "y": 783
+   },
+   "name": "n38.823_w078.398__z11_578_783",
+   "bounds_wgs84": [
+    -78.3984375,
+    38.822591,
+    -78.2226562,
+    38.9594088
+   ],
+   "sw_corner": [
+    38.822591,
+    -78.398438
+   ],
+   "zoom_range": [
+    11,
+    17
+   ],
+   "tiles": 1135,
+   "bytes": 5777312,
+   "sha256": "3d519f9c44059e9f954ec71451a50a6cf65ad9ecba2d6238bfc377e80428f53e",
+   "format_version": 1,
+   "layer_version": 1,
+   "generator": "avioweave-terrain 0.5.0 (2a71f97)",
+   "built_utc": "2026-12-29T20:52:17Z",
+   "region": "us-va-warren-county",
+   "license": "ODbL-1.0",
+   "attribution": "\u00a9 OpenStreetMap contributors; USDA FSA NAIP; MRLC NLCD 2021"
+  },
+  {
+   "path": "cells/z11/578/784/material.pmtiles",
+   "layer": "material",
+   "kind": "cell",
+   "cell": {
+    "z": 11,
+    "x": 578,
+    "y": 784
+   },
+   "name": "n38.686_w078.398__z11_578_784",
+   "bounds_wgs84": [
+    -78.3984375,
+    38.6855098,
+    -78.2226562,
+    38.822591
+   ],
+   "sw_corner": [
+    38.68551,
+    -78.398438
+   ],
+   "zoom_range": [
+    11,
+    16
+   ],
+   "tiles": 428,
+   "bytes": 1591723,
+   "sha256": "e3fb26119c31f49eef9a4cc6e9ac98789976fb3c1531809dd8fcf3a3f8ceac0a",
+   "format_version": 1,
+   "layer_version": 1,
+   "generator": "avioweave-terrain 0.5.0 (2a71f97)",
+   "built_utc": "2026-12-29T20:52:17Z",
+   "region": "us-va-warren-county",
+   "license": "ODbL-1.0",
+   "attribution": "\u00a9 OpenStreetMap contributors; USDA FSA NAIP; MRLC NLCD 2021"
+  },
+  {
+   "path": "cells/z11/579/782/material.pmtiles",
+   "layer": "material",
+   "kind": "cell",
+   "cell": {
+    "z": 11,
+    "x": 579,
+    "y": 782
+   },
+   "name": "n38.959_w078.223__z11_579_782",
+   "bounds_wgs84": [
+    -78.2226562,
+    38.9594088,
+    -78.046875,
+    39.0959629
+   ],
+   "sw_corner": [
+    38.959409,
+    -78.222656
+   ],
+   "zoom_range": [
+    11,
+    16
+   ],
+   "tiles": 699,
+   "bytes": 4436946,
+   "sha256": "04d478afa57015b5799a32137f9af80ffc64064073d180aafe6843320817bcf7",
+   "format_version": 1,
+   "layer_version": 1,
+   "generator": "avioweave-terrain 0.5.0 (2a71f97)",
+   "built_utc": "2026-12-29T20:52:17Z",
+   "region": "us-va-warren-county",
+   "license": "ODbL-1.0",
+   "attribution": "\u00a9 OpenStreetMap contributors; USDA FSA NAIP; MRLC NLCD 2021"
+  },
+  {
+   "path": "cells/z11/579/783/material.pmtiles",
+   "layer": "material",
+   "kind": "cell",
+   "cell": {
+    "z": 11,
+    "x": 579,
+    "y": 783
+   },
+   "name": "n38.823_w078.223__z11_579_783",
+   "bounds_wgs84": [
+    -78.2226562,
+    38.822591,
+    -78.046875,
+    38.9594088
+   ],
+   "sw_corner": [
+    38.822591,
+    -78.222656
+   ],
+   "zoom_range": [
+    11,
+    17
+   ],
+   "tiles": 1272,
+   "bytes": 7054455,
+   "sha256": "a3586da3b5cefad169d6dc18c282140365b6042a444e421e9cae60ac60a97ac5",
+   "format_version": 1,
+   "layer_version": 1,
+   "generator": "avioweave-terrain 0.5.0 (2a71f97)",
+   "built_utc": "2026-12-29T20:52:17Z",
+   "region": "us-va-warren-county",
+   "license": "ODbL-1.0",
+   "attribution": "\u00a9 OpenStreetMap contributors; USDA FSA NAIP; MRLC NLCD 2021"
+  },
+  {
+   "path": "cells/z11/579/784/material.pmtiles",
+   "layer": "material",
+   "kind": "cell",
+   "cell": {
+    "z": 11,
+    "x": 579,
+    "y": 784
+   },
+   "name": "n38.686_w078.223__z11_579_784",
+   "bounds_wgs84": [
+    -78.2226562,
+    38.6855098,
+    -78.046875,
+    38.822591
+   ],
+   "sw_corner": [
+    38.68551,
+    -78.222656
+   ],
+   "zoom_range": [
+    11,
+    16
+   ],
+   "tiles": 136,
+   "bytes": 328223,
+   "sha256": "d317bb01b3582bebaee962e433593a348a768c7670c635f5260f324af197f876",
+   "format_version": 1,
+   "layer_version": 1,
+   "generator": "avioweave-terrain 0.5.0 (2a71f97)",
+   "built_utc": "2026-12-29T20:52:17Z",
+   "region": "us-va-warren-county",
+   "license": "ODbL-1.0",
+   "attribution": "\u00a9 OpenStreetMap contributors; USDA FSA NAIP; MRLC NLCD 2021"
+  },
+  {
+   "path": "cells/z11/580/782/material.pmtiles",
+   "layer": "material",
+   "kind": "cell",
+   "cell": {
+    "z": 11,
+    "x": 580,
+    "y": 782
+   },
+   "name": "n38.959_w078.047__z11_580_782",
+   "bounds_wgs84": [
+    -78.046875,
+    38.9594088,
+    -77.8710938,
+    39.0959629
+   ],
+   "sw_corner": [
+    38.959409,
+    -78.046875
+   ],
+   "zoom_range": [
+    11,
+    16
+   ],
+   "tiles": 110,
+   "bytes": 273007,
+   "sha256": "93a0204895d1490d322bf0299b67b692c445a55f22de89509cfce2b91532ea6c",
+   "format_version": 1,
+   "layer_version": 1,
+   "generator": "avioweave-terrain 0.5.0 (2a71f97)",
+   "built_utc": "2026-12-29T20:52:17Z",
+   "region": "us-va-warren-county",
+   "license": "ODbL-1.0",
+   "attribution": "\u00a9 OpenStreetMap contributors; USDA FSA NAIP; MRLC NLCD 2021"
+  },
+  {
+   "path": "cells/z11/580/783/material.pmtiles",
+   "layer": "material",
+   "kind": "cell",
+   "cell": {
+    "z": 11,
+    "x": 580,
+    "y": 783
+   },
+   "name": "n38.823_w078.047__z11_580_783",
+   "bounds_wgs84": [
+    -78.046875,
+    38.822591,
+    -77.8710938,
+    38.9594088
+   ],
+   "sw_corner": [
+    38.822591,
+    -78.046875
+   ],
+   "zoom_range": [
+    11,
+    16
+   ],
+   "tiles": 34,
+   "bytes": 81301,
+   "sha256": "26be03546664919ea4992ca60878956cb441c46188679789871ff3be6ff46b28",
+   "format_version": 1,
+   "layer_version": 1,
+   "generator": "avioweave-terrain 0.5.0 (2a71f97)",
+   "built_utc": "2026-12-29T20:52:17Z",
+   "region": "us-va-warren-county",
+   "license": "ODbL-1.0",
+   "attribution": "\u00a9 OpenStreetMap contributors; USDA FSA NAIP; MRLC NLCD 2021"
+  }
+ ]
+}
