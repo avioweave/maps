@@ -2,6 +2,9 @@
 
 # AvioWeave Maps
 
+<img src="icon.svg" width="72" height="72" alt="icon" align="right">
+
+
 [![AvioWeave Maps: Land cover by location. A glowing tiled map of green fields, forest, farmland and small towns along a winding blue river, one tile highlighted.](docs/social-preview-640.jpg)](docs/social-preview.jpg)
 
 A world-wide, community-built collection of **ground material cells** for browser flight and driving sims: what the
